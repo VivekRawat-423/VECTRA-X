@@ -2,7 +2,7 @@
   <img src="Docs/Logo/VECTRA-X_Logo_White.png" alt="Vectra-X Logo" width="540" />
 </p>
 
-# VECTRA-X-Custom-Force-Sensing-Haptic-HOTAS-Controller
+# VECTRA-X Custom Force Sensing Haptic HOTAS Controller
 
 VECTRA-X is a custom-built, expandable HOTAS (Hands-On Throttle-and-Stick) controller designed to explore force-sensitive flight control, embedded systems, and human-machine interaction.
 
