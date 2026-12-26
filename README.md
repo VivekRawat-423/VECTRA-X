@@ -10,6 +10,10 @@ Powered by a Raspberry Pi Pico, the controller uses dual 10 kg load cells interf
 
 The system also integrates multi-colour LED indicators for visual locking-state feedback and a vibration motor for programmable haptic feedback. Designed with modularity and future expansion in mind, the platform also allows for additional controls such as paddle switches.
 
+<p align="center">
+  <img src="Docs/Not_Imp/V1_Image.png" alt="v1_Img" width="540" />
+</p>
+
 Key Features
 
 Dual load-cell-based force sensing using HX711 modules.
